@@ -1,0 +1,117 @@
+import type { Config } from "tailwindcss";
+
+/**
+ * Design tokens transcribed verbatim from the source-of-truth
+ * `executive_search_design_system/DESIGN.md`. Do not redefine colors,
+ * typography, spacing or radii outside of this file.
+ */
+const config: Config = {
+  darkMode: "class",
+  content: ["./src/**/*.{ts,tsx,mdx}"],
+  theme: {
+    extend: {
+      colors: {
+        surface: "#f8f9fa",
+        "surface-dim": "#d9dadb",
+        "surface-bright": "#f8f9fa",
+        "surface-container-lowest": "#ffffff",
+        "surface-container-low": "#f3f4f5",
+        "surface-container": "#edeeef",
+        "surface-container-high": "#e7e8e9",
+        "surface-container-highest": "#e1e3e4",
+        "on-surface": "#191c1d",
+        "on-surface-variant": "#44474d",
+        "inverse-surface": "#2e3132",
+        "inverse-on-surface": "#f0f1f2",
+        outline: "#75777e",
+        "outline-variant": "#c5c6cd",
+        "surface-tint": "#515f78",
+        primary: "#000000",
+        "on-primary": "#ffffff",
+        "primary-container": "#0d1c32",
+        "on-primary-container": "#76849f",
+        "inverse-primary": "#b9c7e4",
+        secondary: "#0453cd",
+        "on-secondary": "#ffffff",
+        "secondary-container": "#356ee7",
+        "on-secondary-container": "#fefcff",
+        tertiary: "#000000",
+        "on-tertiary": "#ffffff",
+        "tertiary-container": "#1a1c1c",
+        "on-tertiary-container": "#838484",
+        error: "#ba1a1a",
+        "on-error": "#ffffff",
+        "error-container": "#ffdad6",
+        "on-error-container": "#93000a",
+        "primary-fixed": "#d6e3ff",
+        "primary-fixed-dim": "#b9c7e4",
+        "on-primary-fixed": "#0d1c32",
+        "on-primary-fixed-variant": "#39475f",
+        "secondary-fixed": "#dae2ff",
+        "secondary-fixed-dim": "#b2c5ff",
+        "on-secondary-fixed": "#001848",
+        "on-secondary-fixed-variant": "#0040a2",
+        "tertiary-fixed": "#e2e2e2",
+        "tertiary-fixed-dim": "#c6c6c7",
+        "on-tertiary-fixed": "#1a1c1c",
+        "on-tertiary-fixed-variant": "#454747",
+        background: "#f8f9fa",
+        "on-background": "#191c1d",
+        "surface-variant": "#e1e3e4",
+      },
+      borderRadius: {
+        DEFAULT: "0.125rem",
+        lg: "0.25rem",
+        xl: "0.5rem",
+        full: "0.75rem",
+      },
+      spacing: {
+        gutter: "24px",
+        "section-gap": "120px",
+        "container-max": "1440px",
+        unit: "8px",
+        "margin-mobile": "20px",
+        "margin-desktop": "64px",
+      },
+      maxWidth: {
+        "container-max": "1440px",
+      },
+      fontFamily: {
+        "headline-lg": ["var(--font-manrope)", "sans-serif"],
+        "headline-lg-mobile": ["var(--font-manrope)", "sans-serif"],
+        "headline-md": ["var(--font-manrope)", "sans-serif"],
+        quote: ["var(--font-manrope)", "sans-serif"],
+        "body-md": ["var(--font-inter)", "sans-serif"],
+        "body-lg": ["var(--font-inter)", "sans-serif"],
+        "display-xl": ["var(--font-manrope)", "sans-serif"],
+        "label-sm": ["var(--font-inter)", "sans-serif"],
+      },
+      fontSize: {
+        "headline-lg": ["40px", { lineHeight: "1.2", letterSpacing: "-0.01em", fontWeight: "700" }],
+        "headline-lg-mobile": ["32px", { lineHeight: "1.2", fontWeight: "700" }],
+        "headline-md": ["24px", { lineHeight: "1.3", fontWeight: "600" }],
+        quote: ["20px", { lineHeight: "1.5", fontWeight: "300" }],
+        "body-md": ["16px", { lineHeight: "1.5", fontWeight: "400" }],
+        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+        "display-xl": ["60px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "800" }],
+        "label-sm": ["13px", { lineHeight: "1.2", letterSpacing: "0.05em", fontWeight: "600" }],
+      },
+      boxShadow: {
+        ambient: "0 20px 40px rgba(10, 25, 47, 0.05)",
+        "ambient-lg": "0 30px 60px rgba(10, 25, 47, 0.12)",
+      },
+      keyframes: {
+        float: {
+          "0%, 100%": { transform: "translateY(0px)" },
+          "50%": { transform: "translateY(-10px)" },
+        },
+      },
+      animation: {
+        float: "float 6s ease-in-out infinite",
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default config;
